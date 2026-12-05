@@ -1,6 +1,6 @@
 
 
-![image alt](https://cdn.discordapp.com/attachments/1271447153495113740/1503336318539661484/IMG_3668.png?ex=6acc074c&is=6acab5cc&hm=ba39acbb79fff1a2a79c849e4ed79bfd5e490c22d3b8b974ac0f1696d588cb66&)
+![image alt](https://cdn.discordapp.com/attachments/1271447153495113740/1503336318539661484/IMG_3668.png?ex=6b15328c&is=6b13e10c&hm=f9687820e200232693d05e32f86241fa2b064f004bbfd775d890db3578caca17&)
 
 
 
@@ -10,7 +10,7 @@
 ༄.°☁︎ → I'm very awkward with conversations, So sorry in advance if any interaction may came off mean,, I block freely / whenever I'm uncomfortable , , ᯓ   ‧₊˚♪ 𝄞₊˚⊹  ── .✦
 
 
-༄.°☁︎ → You can say hi to me if you want ! just sometimes check my ponies name before interact ! but everyone are welcome to say hi  ꉂ(˵˃ ᗜ ˂˵) , , ᯓ   .ᐟ .ᐟ  ── .✦
+༄.°☁︎ → Feel free to talk to me!! But please be mindful while interact with me!! T.T I get overwhelmed and anxious easily most of the time.. though if ur my friends I’m totally fine with jokes .. just please use tonetags and keep it minimum !!  ꉂ(˵˃ ᗜ ˂˵) , , ᯓ   .ᐟ .ᐟ  ── .✦
 
 
 ## . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.
